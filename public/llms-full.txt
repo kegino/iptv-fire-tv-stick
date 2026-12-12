@@ -1,0 +1,39 @@
+# IPTV Fire TV Stick — Documentação Completa (llms-full.txt)
+
+## Identidade do Serviço
+- Marca: IPTV Fire TV Stick
+- Domínio canônico: https://iptvfiretvstick.site
+- Idioma: Português do Brasil (pt-BR)
+- Especialidade: IPTV em 4K HDR sem travamentos otimizado para Amazon Fire TV Stick Lite, Fire TV Stick HD, Fire TV Stick 4K, Fire TV Stick 4K Max e Fire TV Cube.
+- WhatsApp oficial de suporte e testes: +55 62 98265-8713
+- Link oficial de assinatura: https://cliente.connectword.online/assinar?codigo=PROMO35-M4Z8Q3&ref=iptvfiretvstick
+- Prova social: Avaliação média 4,9/5 baseada em 8.740 avaliações e mais de 8.700 Fire TV Sticks configurados.
+
+## Especificações Técnicas e Catálogo
+- Quantidade de conteúdo: Mais de 35.000 canais ao vivo, filmes e séries sob demanda (VOD).
+- Qualidades suportadas: 4K HDR, Full HD (1080p 60fps), HD (720p) e SD.
+- Compressão de vídeo: H265 (HEVC) com decodificação por hardware (HW) para rodar leve no Fire Stick Lite (1 GB RAM) e com máximo detalhe no Fire Stick 4K Max (2 GB RAM / Wi-Fi 6E).
+- Categorias incluídas: Canais abertos e fechados, Futebol, Esportes ao vivo, Pay-per-view, Filmes lançamentos, Séries dubladas e legendadas, Desenhos/Kids, Documentários e Adulto (+18) com bloqueio parental opcional.
+- Protocolos compatíveis: M3U, MAG, HLS, MPEGTS, RTMP e API Xtream Codes.
+- Sistemas suportados: Fire OS 6, Fire OS 7 e Fire OS 8 (além de Smart TVs, Android, iPhone, PC e TV Box).
+
+## Tabela de Planos
+1. Plano Mensal — R$35 por 1 mês de acesso completo.
+2. Plano Trimestral — R$90 por 3 meses de acesso completo (R$30/mês).
+3. Plano Semestral — R$170 por 6 meses de acesso completo (R$28,33/mês).
+4. Plano Anual — R$280 por 12 meses de acesso completo (R$23,33/mês — economia de R$140).
+
+Todos os planos liberam o catálogo idêntico, sem fidelidade automática e com suporte de instalação via Downloader.
+
+## Fluxo de Instalação via Downloader no Fire TV Stick
+1. Baixar o aplicativo gratuito Downloader na Amazon Appstore diretamente pelo controle Alexa.
+2. Ir em Configurações > Meu Fire TV > Sobre, clicar 7 vezes no nome do dispositivo para revelar as Opções de Desenvolvedor e ativar "Instalar aplicativos desconhecidos" para o Downloader.
+3. Abrir o Downloader, digitar o código numérico curto fornecido pela equipe IPTV Fire TV Stick no WhatsApp e instalar o player leve recomendado para o modelo do aparelho.
+4. Apagar o arquivo APK após a instalação para economizar memória interna, abrir o player, informar usuário/senha do teste grátis ou assinatura ativa e assistir em 4K HDR.
+
+## Resumo dos 5 Guias Oficiais do Blog
+1. /blog/como-instalar-iptv-fire-tv-stick-via-downloader — Tutorial passo a passo completo para instalar IPTV no Fire TV Stick pelo Downloader sem computador.
+2. /blog/ativar-fontes-desconhecidas-fire-os-guia — Como revelar o menu oculto de Opções de Desenvolvedor com 7 cliques no Fire OS 7 e 8 e liberar o Downloader com segurança.
+3. /blog/melhores-players-iptv-fire-tv-stick-2026 — Comparativo de players leves (TiviMate, XCIPTV, Smarters, IBO) com foco em RAM, EPG, Auto Frame Rate e controle Alexa.
+4. /blog/fire-tv-stick-lite-vs-4k-max-para-iptv — Diferenças reais entre Fire Stick Lite, HD, 4K e 4K Max para rodar IPTV H265 em 1080p e 4K HDR, incluindo dica do extensor HDMI.
+5. /blog/liberar-memoria-cache-fire-stick-iptv-rapido — Rotina de limpeza de cache sem apagar dados de login, desativação de autoplay de trailers e uso da fonte de energia original da tomada.
