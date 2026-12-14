@@ -30,7 +30,7 @@ export function SiteHeader() {
             width={36}
             height={36}
             decoding="async"
-            className="size-9 rounded-lg border border-[#FF5A1F]/40 shadow-[0_0_20px_-6px_rgba(255,90,31,0.7)] transition-transform group-hover:scale-105"
+            className="size-9 rounded-lg border border-[#FF5A1F]/40 shadow-[0_0_20px_-6px_rgba(255,90,31,0.7)] transition-transform group-hover:scale-105 drop-shadow-sm"
           />
           <div className="flex flex-col leading-none">
             <span className="font-display text-base font-bold tracking-tight text-[#F4F3FA]">
