@@ -85,7 +85,7 @@ export function Hero() {
             {/* Social proof bar */}
             <div className="mt-8 flex flex-wrap items-center gap-4 rounded-xl border border-violet-500/20 bg-[#181624]/85 px-4 py-3.5">
               <div className="flex items-center gap-1.5">
-                <div className="flex text-[#FF5A1F]" aria-label="Avaliação 4,9 de 5 estrelas">
+                <div className="flex text-[#FF5A1F]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
                   {[0, 1, 2, 3, 4].map((i) => (
                     <Star key={i} className="size-4 fill-current" aria-hidden="true" />
                   ))}
