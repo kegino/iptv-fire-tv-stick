@@ -8,8 +8,8 @@ import {
   Mic,
   MonitorPlay,
   Sparkles,
-  Tv2,
-} from "lucide-react";
+  Tv2
+        } from "lucide-react";
 import { Hero } from "@/components/Hero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { PlanCard, PLANS } from "@/components/PlanCard";
@@ -29,38 +29,38 @@ const FIRE_ADVANTAGES = [
     icon: Download,
     tag: "DOWNLOADER",
     title: "Downloader em 2 minutos",
-    desc: "Você baixa o Downloader na Amazon Appstore, digita o código curto que enviamos e instala o player leve sem precisar de computador.",
-  },
+    desc: "Você baixa o Downloader na Amazon Appstore, digita o código curto que enviamos e instala o player leve sem precisar de computador."
+        },
   {
     icon: Gauge,
     tag: "FIRE OS LEVE",
     title: "Leve no Fire Stick Lite",
-    desc: "Player enxuto com decodificação por hardware e codec H265 para rodar liso mesmo no Fire TV Stick Lite de 1 GB de RAM.",
-  },
+    desc: "Player enxuto com decodificação por hardware e codec H265 para rodar liso mesmo no Fire TV Stick Lite de 1 GB de RAM."
+        },
   {
     icon: Sparkles,
     tag: "ULTRA HD",
     title: "4K HDR no 4K e 4K Max",
-    desc: "Aproveite Wi-Fi 6E, Dolby Vision e 60 fps reais no futebol e cinema com rotas dedicadas no Brasil e zero engasgo.",
-  },
+    desc: "Aproveite Wi-Fi 6E, Dolby Vision e 60 fps reais no futebol e cinema com rotas dedicadas no Brasil e zero engasgo."
+        },
   {
     icon: Tv2,
     tag: "CATÁLOGO COMPLETO",
     title: "35.000+ canais e VOD",
-    desc: "Canais abertos, fechados, esportes, pay-per-view, filmes lançamentos, séries dubladas e legendadas, desenhos e adulto (+18).",
-  },
+    desc: "Canais abertos, fechados, esportes, pay-per-view, filmes lançamentos, séries dubladas e legendadas, desenhos e adulto (+18)."
+        },
   {
     icon: Mic,
     tag: "CONTROLE ALEXA",
     title: "Troca rápida no controle Alexa",
-    desc: "Interface feita sob medida para o direcional do controle Fire TV: guia EPG claro, favoritos com 1 clique e zapping instantâneo.",
-  },
+    desc: "Interface feita sob medida para o direcional do controle Fire TV: guia EPG claro, favoritos com 1 clique e zapping instantâneo."
+        },
   {
     icon: Headset,
     tag: "SUPORTE POR PRINT",
     title: "Suporte humano por print",
-    desc: "Nossa equipe acompanha sua instalação passo a passo com prints reais do Fire OS todos os dias no WhatsApp.",
-  },
+    desc: "Nossa equipe acompanha sua instalação passo a passo com prints reais do Fire OS todos os dias no WhatsApp."
+        },
 ];
 
 const DOWNLOADER_STEPS = [
@@ -68,20 +68,20 @@ const DOWNLOADER_STEPS = [
     step: "01",
     code: "APPSTORE",
     title: "Instale o app Downloader na loja Amazon",
-    desc: "No seu Fire TV Stick, clique na lupa, procure por 'Downloader', faça o download gratuito e ative a permissão nas Opções de Desenvolvedor.",
-  },
+    desc: "No seu Fire TV Stick, clique na lupa, procure por 'Downloader', faça o download gratuito e ative a permissão nas Opções de Desenvolvedor."
+        },
   {
     step: "02",
     code: "CÓDIGO DIRETO",
     title: "Digite o código do player que enviamos no WhatsApp",
-    desc: "Abra o Downloader, informe o código numérico curto que enviamos conforme seu modelo (Lite, HD, 4K ou 4K Max) e conclua a instalação em segundos.",
-  },
+    desc: "Abra o Downloader, informe o código numérico curto que enviamos conforme seu modelo (Lite, HD, 4K ou 4K Max) e conclua a instalação em segundos."
+        },
   {
     step: "03",
     code: "PLAY EM 4K",
     title: "Insira seu acesso e assista em 4K HDR",
-    desc: "Coloque usuário e senha do seu teste grátis ou plano ativo e aproveite mais de 35.000 canais ao vivo, filmes, séries e esportes sem travar.",
-  },
+    desc: "Coloque usuário e senha do seu teste grátis ou plano ativo e aproveite mais de 35.000 canais ao vivo, filmes, séries e esportes sem travar."
+        },
 ];
 
 const productSchema = {
@@ -91,23 +91,16 @@ const productSchema = {
   description: DESCRIPTION,
   brand: { "@type": "Brand", name: SITE_NAME },
   image: `${SITE_URL}/og-image.webp`,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "8740",
-    bestRating: "5",
-    worstRating: "1",
-  },
   offers: {
     "@type": "AggregateOffer",
     priceCurrency: "BRL",
     lowPrice: "35.00",
-    highPrice: "280.00",
+    highPrice: "300.00",
     offerCount: String(PLANS.length),
     availability: "https://schema.org/InStock",
-    url: `${SITE_URL}/planos`,
-  },
-};
+    url: `${SITE_URL}/planos`
+        }
+        };
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -115,9 +108,9 @@ const faqSchema = {
   mainEntity: HOME_FAQ.map((f) => ({
     "@type": "Question",
     name: f.q,
-    acceptedAnswer: { "@type": "Answer", text: f.a },
-  })),
-};
+    acceptedAnswer: { "@type": "Answer", text: f.a }
+        }))
+        };
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -125,10 +118,10 @@ export const Route = createFileRoute("/")({
     scripts: [
       { type: "application/ld+json", children: JSON.stringify(productSchema) },
       { type: "application/ld+json", children: JSON.stringify(faqSchema) },
-    ],
-  }),
-  component: HomePage,
-});
+    ]
+        }),
+  component: HomePage
+        });
 
 function HomePage() {
   const featuredPosts = POSTS.slice(0, 3);

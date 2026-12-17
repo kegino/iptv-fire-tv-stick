@@ -43,7 +43,6 @@ export function Hero() {
                   key={model}
                   className="inline-flex items-center gap-1.5 rounded-md border border-violet-500/25 bg-[#181624] px-2.5 py-1 font-mono text-[11px] font-medium text-[#C4B5FD]"
                 >
-                  <span className="size-1.5 rounded-full bg-[#FF5A1F]" aria-hidden="true" />
                   {model}
                 </span>
               ))}
@@ -85,11 +84,7 @@ export function Hero() {
             {/* Social proof bar */}
             <div className="mt-8 flex flex-wrap items-center gap-4 rounded-xl border border-violet-500/20 bg-[#181624]/85 px-4 py-3.5">
               <div className="flex items-center gap-1.5">
-                <div className="flex text-[#FF5A1F]" role="img" aria-label="Avaliação 4,9 de 5 estrelas">
-                  {[0, 1, 2, 3, 4].map((i) => (
-                    <Star key={i} className="size-4 fill-current" aria-hidden="true" />
-                  ))}
-                </div>
+                
                 <span className="font-display text-sm font-bold text-[#F4F3FA]">4,9/5</span>
               </div>
               <span className="hidden h-4 w-px bg-violet-500/25 sm:inline-block" aria-hidden="true" />

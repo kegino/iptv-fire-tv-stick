@@ -41,10 +41,10 @@ export const PLANS: Plan[] = [
   {
     id: "trimestral",
     name: "Trimestral",
-    price: "R$90",
+    price: "R$100",
     numericPrice: "90.00",
     period: "3 meses de acesso completo",
-    perMonthNote: "Equivalente a R$30/mês",
+    perMonthNote: "Equivalente a R$33,33/mês",
     keyword: "Plano Trimestral IPTV Fire TV Stick",
   },
   {
@@ -59,10 +59,10 @@ export const PLANS: Plan[] = [
   {
     id: "anual",
     name: "Anual",
-    price: "R$280",
+    price: "R$300",
     numericPrice: "280.00",
     period: "12 meses de acesso completo",
-    perMonthNote: "Equivalente a R$23,33/mês • Economize R$140",
+    perMonthNote: "Equivalente a R$25,00/mês • Economize R$120",
     keyword: "Plano Anual IPTV Fire TV Stick",
     featured: true,
     badge: "Melhor Custo-Benefício",

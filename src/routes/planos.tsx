@@ -8,7 +8,7 @@ import { WhatsAppButton } from "@/components/WhatsAppButton";
 
 const TITLE = "Planos IPTV Fire TV Stick — Preços a partir de R$35/mês";
 const DESCRIPTION =
-  "Confira os planos IPTV Fire TV Stick: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. 35.000+ canais, 4K HDR, filmes, séries e instalação via Downloader.";
+  "Confira os planos IPTV Fire TV Stick: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. 35.000+ canais, 4K HDR, filmes, séries e instalação via Downloader.";
 
 export const Route = createFileRoute("/planos")({
   head: () => ({

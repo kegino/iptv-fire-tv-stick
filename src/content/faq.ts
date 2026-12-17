@@ -46,7 +46,7 @@ export const FULL_FAQ: FaqItem[] = [
   },
   {
     q: "Quais são os preços e formas de pagamento para assinar?",
-    a: "Temos plano Mensal por R$35, Trimestral por R$90, Semestral por R$170 e Anual por R$280 — todos com o mesmo catálogo de 35.000+ canais e VOD. O pagamento é feito via Pix ou cartão pelo checkout seguro, com ativação imediata.",
+    a: "Temos plano Mensal por R$35, Trimestral por R$100, Semestral por R$170 e Anual por R$300 — todos com o mesmo catálogo de 35.000+ canais e VOD. O pagamento é feito via Pix ou cartão pelo checkout seguro, com ativação imediata.",
   },
   {
     q: "Como funciona a renovação sem perder meus favoritos no Fire Stick?",
