@@ -85,14 +85,14 @@ export function Hero() {
             <div className="mt-8 flex flex-wrap items-center gap-4 rounded-xl border border-violet-500/20 bg-[#181624]/85 px-4 py-3.5">
               <div className="flex items-center gap-1.5">
                 
-                <span className="font-display text-sm font-bold text-[#F4F3FA]">4,9/5</span>
+                <span className="font-display text-sm font-bold text-[#F4F3FA]">4,8/5</span>
               </div>
               <span className="hidden h-4 w-px bg-violet-500/25 sm:inline-block" aria-hidden="true" />
               <div className="flex items-center gap-2 text-xs text-[#A4A0BA] sm:text-sm">
                 <ShieldCheck className="size-4 shrink-0 text-[#8B5CF6]" aria-hidden="true" />
                 <span>
                   <strong className="font-semibold text-[#F4F3FA]">
-                    Mais de 8.700 Fire TV Sticks configurados
+                    8.015 Fire TV Sticks configurados
                   </strong>{" "}
                   no Brasil
                 </span>

@@ -91,6 +91,13 @@ const productSchema = {
   description: DESCRIPTION,
   brand: { "@type": "Brand", name: SITE_NAME },
   image: `${SITE_URL}/og-image.webp`,
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.8",
+    reviewCount: "8015",
+    bestRating: "5",
+    worstRating: "1",
+  },
   offers: {
     "@type": "AggregateOffer",
     priceCurrency: "BRL",
